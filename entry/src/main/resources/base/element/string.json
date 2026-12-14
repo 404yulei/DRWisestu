@@ -1,0 +1,28 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "DR智慧学工"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "DR智慧学工"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "DR智慧学工"
+    },
+    {
+      "name": "app_name",
+      "value": "DR智慧学工"
+    },
+    {
+      "name": "permission_reason_location",
+      "value": "用于请假申请时获取当前位置信息"
+    },
+    {
+      "name": "permission_reason_gesture",
+      "value": "用于识别握持手状态，自动调整新增按钮位置"
+    }
+  ]
+}
