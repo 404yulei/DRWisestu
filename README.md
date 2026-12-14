@@ -8,6 +8,16 @@
 
 基于 HarmonyOS（ArkTS / ArkUI）开发的学生学工端应用，包名为 `com.nodr.wisestu`。项目采用 Stage 模型，使用 `HdsNavigation` / `HdsNavDestination` 与沉浸光感材质，提供登录、首页功能宫格、请假、通知、活动报名、未读消息、个人信息与账号安全等能力。
 
+![image1](jpg/1.jpg)
+![image2](jpg/2.png)
+![image3](jpg/3.png)
+![image4](jpg/4.png)
+![image5](jpg/5.png)
+![image6](jpg/6.png)
+![image7](jpg/7.png)
+
+
+
 ## 功能概览
 
 - **登录与会话**
